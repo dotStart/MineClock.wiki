@@ -6,7 +6,7 @@ MineClock uses various third party libraries to do its bidding and as such, we'd
 | [Guice][Guice]                                    | Google            | [Apache License, Version 2.0][Apache-2.0] |
 | [Log4j 2.x][Log4j]                                | Apache Foundation | [Apache License, Version 2.0][Apache-2.0] |
 | [Netty][Netty]                                    | The Netty project | [Apache License, Version 2.0][Apache-2.0] |
-| [SpotBugs][SputBugs] (formerly known as FindBugs) | Various           | [Lesser General Public License][LGPL-3.0] | 
+| [SpotBugs][SpotBugs] (formerly known as FindBugs) | Various           | [Lesser General Public License][LGPL-3.0] | 
 
 [FontAwesome]: https://fontawesome.com/
 [Guice]: https://github.com/google/guice
