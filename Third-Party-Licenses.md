@@ -1,7 +1,7 @@
 MineClock uses various third party libraries to do its bidding and as such, we'd like to give credit where credit is due:
 
 | Project Name                                      | Author            | License                                   |
-+---------------------------------------------------+-------------------+-------------------------------------------+
+| ------------------------------------------------- | ----------------- | ----------------------------------------- |
 | [FontAwesome][FontAwesome]                        | Fonticons         | [Creative Commons BY][CC-BY], [SIL Open Font License][OFL] |
 | [Guice][Guice]                                    | Google            | [Apache License, Version 2.0][Apache-2.0] |
 | [Log4j 2.x][Log4j]                                | Apache Foundation | [Apache License, Version 2.0][Apache-2.0] |
