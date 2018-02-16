@@ -12,7 +12,7 @@ MineClock uses various third party libraries to do its bidding and as such, we'd
 [Guice]: https://github.com/google/guice
 [Log4j]: https://logging.apache.org/log4j/2.x/
 [Netty]: https://netty.io
-[Spotbugs]: https://spotbugs.github.io/
+[SpotBugs]: https://spotbugs.github.io/
 
 [Apache-2.0]: https://www.apache.org/licenses/LICENSE-2.0.txt
 [CC-BY]: https://creativecommons.org/licenses/by/4.0/
